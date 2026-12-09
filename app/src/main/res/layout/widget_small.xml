@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small widget (2×1): three icon buttons. The first and last button round off with the
+     widget's corners and the joins between them stay tight, so the row follows the widget shape. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="horizontal"
+    android:padding="@dimen/widget_padding">
+
+    <FrameLayout
+        android:id="@+id/widget_qr"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/widget_btn_start"
+        android:contentDescription="@string/widget_scan_qr">
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_qr_tile"
+            android:tint="@color/widget_on_primary"
+            android:importantForAccessibility="no"
+            android:layout_gravity="center" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/widget_doc"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/widget_btn_middle"
+        android:contentDescription="@string/widget_scan_doc">
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_widget_doc"
+            android:tint="@color/widget_on_container1"
+            android:importantForAccessibility="no"
+            android:layout_gravity="center" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/widget_note"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/widget_btn_end"
+        android:contentDescription="@string/widget_snap_notes">
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_widget_note"
+            android:tint="@color/widget_on_container2"
+            android:importantForAccessibility="no"
+            android:layout_gravity="center" />
+    </FrameLayout>
+</LinearLayout>

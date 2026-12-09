@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Right-to-left: first button sits on the right. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/widget_primary" />
+    <corners
+        android:topLeftRadius="@dimen/widget_join_radius"
+        android:topRightRadius="@dimen/widget_inner_radius"
+        android:bottomRightRadius="@dimen/widget_inner_radius"
+        android:bottomLeftRadius="@dimen/widget_join_radius" />
+</shape>
